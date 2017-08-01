@@ -40,3 +40,7 @@ https://www.youtube.com/watch?v=MMOF0G_2H0A
 
 WSJ article: https://www.wsj.com/articles/ibm-pushes-blockchain-into-the-supply-chain-1468528824 
 
+
+
+
+
