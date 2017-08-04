@@ -1,5 +1,12 @@
 Welcome to the BlockchainIBM wiki!
+---------------------
 
+Video: How Mizuho Bank leverages Blockchain for Trade Finance
+https://www.youtube.com/embed/FmhB83dCYzg
+
+
+
+---------------------
 IBM Blockchain Founder Accelerator (New):
 
 https://www.ibm.com/blockchain/accelerator/#apply 
