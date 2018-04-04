@@ -50,8 +50,8 @@ Hyperledger Composer basics, [Part 2](https://www.ibm.com/developerworks/cloud/l
 
 Hyperledger Composer basics, [Part 3](https://www.ibm.com/developerworks/cloud/library/cl-deploy-interact-extend-local-blockchain-network-with-hyperledger-composer/index.html?ca=drs-): Deploy locally, interact with, and extend your blockchain network Exploring more Hyperledger Composer tools, UIs, and security  https://www.ibm.com/developerworks/cloud/library/cl-deploy-interact-extend-local-blockchain-network-with-hyperledger-composer/index.html?ca=drs- 
 
-Here is a short video of me deploying a sample app on Starter Pack on IBM Blockchain:
-![Video](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/BlockchainApp480p.mov)
+Here is a short video of me deploying a sample app on Starter Pack on IBM Blockchain: 
+https://github.com/navalsinghIBM/BlockchainIBM/blob/master/BlockchainApp480p.mov 
 
 
 **_Connect with me _**
