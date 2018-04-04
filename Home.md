@@ -13,7 +13,7 @@ Wondering where blockchain might apply in your own life? Interested in energy, s
 Apply the coupon code: You may want to use a coupon code in the Billing section of your IBM Cloud ‘Lite’ account to upgrade it to free trial for 6 more months! Request one by sending me an email at naval_singh@in.ibm.com .
 
 Resources:
-I am also sending for you 9 thought leadership studies focused on blockchain.
+I am also sending for you 15 thought leadership studies focused on blockchain.
 * [blockchain-consumer-products](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/blockchain-consumer-products.pdf)
 * [bridging-the-divide](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/bridging-the-divide.pdf)
 * [Building trust in government](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/Building%20trust%20in%20government.pdf)
