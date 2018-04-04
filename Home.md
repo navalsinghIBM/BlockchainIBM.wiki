@@ -7,21 +7,30 @@ Try: IBM code patterns for Blockchain today? https://developer.ibm.com/code/tech
 Attend: The IBM Blockchain team conducted a digital event, "What Every Technical Leader Needs to Know About Blockchain" was held recently.  To ensure you don't miss out on the content, IBM has made the digital event available on-demand for you and anyone in your network. Please share your feedback whether you liked this or not. Feedback helps me in improving the content that I create for Developers.
 Create: Power your neighbourhood (Code pattern): Wondering where blockchain might apply in your own life? Interested in energy, sustainability, or climate change? You can create a basic blockchain app to interact with a decentralized energy network. The idea behind the app is a neighbourhood where residents produce and sell excess solar-panel energy to residents who need it. This is an excellent example of how blockchain can begin to transform our world.
 
-Apply the coupon code: You may want to use this coupon code ( 0F7E550D-4BEC-C43C-BC1E-99361260B61F ) in the Billing section of your IBM Cloud ‘Lite’ account to upgrade it to free trial for 6 more months! 
+Apply the coupon code: You may want to use a coupon code in the Billing section of your IBM Cloud ‘Lite’ account to upgrade it to free trial for 6 more months! Request one by sending me an email at naval_singh@in.ibm.com.
 
 
 Resources
 
 I am also sending for you 9 thought leadership studies focused on blockchain.
-§	Fast forward: Rethinking enterprises, ecosystems and economies with blockchains
-§	Leading the pack in blockchain banking: Trailblazers set the pace
-§	Forward Together: Three ways blockchain Explorers chart a new direction
-§	Blockchain rewires financial markets
-§	Trust in trade
-§	Healthcare rallies for blockchains: Keeping patients at the center
-§	Building trust in government
-§	Blockchain benefits for electronics: Taming complexity with better supply chain visibility
-§	Trust me: Digital identity on blockchain
+
+* blockchain-consumer-products 
+* bridging-the-divide
+* Building trust in government
+* ei_blockchain-for-mobility-services
+* first-on-the-block
+* GBE03790USEN-Healthcare rallies for blockchains_ Keeping patients at the center
+* GBE03809USEN-Blockchain benefits for electronics_Taming complexity with better supply chain visibility
+* GBE03823USEN-Trust me_Digital identity on blockchain
+* GBE03835USEN_Forward Together_ Three ways blockchain Explorers chart a new direction
+* GBP03469USEN-Blockchain rewires financial markets
+* global-business-services-global-business-services-gb-executive-brief-gbe03842usen-20170807
+* Monetizing blockchain-A tailwind for aviation
+* reimagining-telecommunications-with-blockchains
+* Team Medicine_How life sciences can win with blockchain
+* trust-in-insurance
+
+
 
 Whitepaper: For more information on the IBM Blockchain Platform, download the technical white paper here. The technical white paper is also attached below for you in case you face difficulty downloading it from the link.
 
