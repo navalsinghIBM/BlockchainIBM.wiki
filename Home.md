@@ -14,7 +14,7 @@ Resources
 
 I am also sending for you 9 thought leadership studies focused on blockchain.
 
-* 
+* [blockchain-consumer-products](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/blockchain-consumer-products.pdf)
 * bridging-the-divide
 * Building trust in government
 * ei_blockchain-for-mobility-services
