@@ -44,12 +44,17 @@ Newsletter: Next, you may also like to subscribe for IBM’s newsletter over her
 
 ****Tutorials and Demo****
 
-Hyperledger Composer basics, Part 1: Model and test your blockchain network (Tutorial) For a gentle introduction to creating a network prototype for your use case, these step-by-step instructions and videos will get you underway. They introduce you to Hyperledger Composer and its user interface, Hyperledger Composer Playground. In the Playground, you can model and test your new blockchain network with nothing more than Docker and your web browser.
-Hyperledger Composer basics, Part 2: Refine and deploy your blockchain network (Tutorial) Now the fun begins! After reading Part 1, take the next step and install the development tools on your machine, complete unit testing, and deploy your network model to the IBM Cloud so you can start interacting with it. Again, detailed steps and video instruction show you how.
-Marbles demo (GitHub) To practice application and chaincode (smart contract) development using Hyperledger Fabric from the ground up, start with the marbles app and a locally hosted network with running chaincode (provided for you). Full details are in the Readme. You'll be trading marbles in the demo network in no time!
+Hyperledger Composer basics, [Part 1](https://www.ibm.com/developerworks/cloud/library/cl-model-test-your-blockchain-network-with-hyperledger-composer-playground/index.html): Model and test your blockchain network (Tutorial) For a gentle introduction to creating a network prototype for your use case, these step-by-step instructions and videos will get you underway. They introduce you to Hyperledger Composer and its user interface, Hyperledger Composer Playground. In the Playground, you can model and test your new blockchain network with nothing more than Docker and your web browser. https://www.ibm.com/developerworks/cloud/library/cl-model-test-your-blockchain-network-with-hyperledger-composer-playground/index.html 
+
+Hyperledger Composer basics, [Part 2](https://www.ibm.com/developerworks/cloud/library/cl-refine-deploy-your-blockchain-network-with-hyperledger-composer-playground/index.html?ca=drs-): Refine and deploy your blockchain network (Tutorial) Now the fun begins! After reading Part 1, take the next step and install the development tools on your machine, complete unit testing, and deploy your network model to the IBM Cloud so you can start interacting with it. Again, detailed steps and video instruction show you how. https://www.ibm.com/developerworks/cloud/library/cl-refine-deploy-your-blockchain-network-with-hyperledger-composer-playground/index.html?ca=drs- 
+
+Hyperledger Composer basics, [Part 3](https://www.ibm.com/developerworks/cloud/library/cl-deploy-interact-extend-local-blockchain-network-with-hyperledger-composer/index.html?ca=drs-): Deploy locally, interact with, and extend your blockchain network Exploring more Hyperledger Composer tools, UIs, and security  https://www.ibm.com/developerworks/cloud/library/cl-deploy-interact-extend-local-blockchain-network-with-hyperledger-composer/index.html?ca=drs- 
+
+Here is a short video of me deploying a sample app on Starter Pack on IBM Blockchain:
+![Video](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/BlockchainApp480p.mov)
+
 
 **_Connect with me _**
-
 I am offering you a free, 30 minute one-on-one consultation with an IBM Blockchain expert. Whether business related or technical, I can help you get answers. 
 Please join in fellow developers at Slack community: http://slackrequest.mybluemix.net/  After you have joined in, please look up for me by name: ‘Naval Singh’. Please also ‘@’ mention me to trigger a notification alert that will come to me.
 ![](https://github.com/navalsinghIBM/BlockchainIBM/blob/master/IBM%20blockchain%20public%20references_19122017.png)
