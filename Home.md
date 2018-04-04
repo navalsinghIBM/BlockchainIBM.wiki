@@ -7,7 +7,8 @@ Try: IBM code patterns for Blockchain today? https://developer.ibm.com/code/tech
 Attend: The IBM Blockchain team conducted a digital event, "What Every Technical Leader Needs to Know About Blockchain" was held recently.  To ensure you don't miss out on the content, IBM has made the digital event available on-demand for you and anyone in your network.
 
 Create: 
-Power your neighbourhood (Code pattern): Wondering where blockchain might apply in your own life? Interested in energy, sustainability, or climate change? You can create a basic blockchain app to interact with a decentralized energy network. The idea behind the app is a neighbourhood where residents produce and sell excess solar-panel energy to residents who need it. This is an excellent example of how blockchain can begin to transform our world.
+Power your neighbourhood (Code pattern): https://developer.ibm.com/code/patterns/decentralized-energy-hyperledger-composer/ 
+Wondering where blockchain might apply in your own life? Interested in energy, sustainability, or climate change? You can create a basic blockchain app to interact with a decentralized energy network. The idea behind the app is a neighbourhood where residents produce and sell excess solar-panel energy to residents who need it. This is an excellent example of how blockchain can begin to transform our world.
 
 Apply the coupon code: You may want to use a coupon code in the Billing section of your IBM Cloud ‘Lite’ account to upgrade it to free trial for 6 more months! Request one by sending me an email at naval_singh@in.ibm.com .
 
