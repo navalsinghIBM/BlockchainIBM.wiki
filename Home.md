@@ -4,7 +4,7 @@ For your action
 
 Try: IBM code patterns for Blockchain today? https://developer.ibm.com/code/technologies/blockchain/
 
-Attend: The IBM Blockchain team conducted a digital event, "What Every Technical Leader Needs to Know About Blockchain" was held recently.  To ensure you don't miss out on the content, IBM has made the digital event available on-demand for you and anyone in your network.
+Attend: The IBM Blockchain team conducted a digital event, "What Every Technical Leader Needs to Know About Blockchain" was held recently.  To ensure you don't miss out on the content, IBM has made the digital event available on-demand for you and anyone in your network. https://www.ibm.com/events/7A2QNWES 
 
 Create: 
 Power your neighbourhood (Code pattern): https://developer.ibm.com/code/patterns/decentralized-energy-hyperledger-composer/ 
